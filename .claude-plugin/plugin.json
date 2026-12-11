@@ -1,0 +1,6 @@
+{
+  "name": "cpp-hotpath-skills",
+  "version": "0.1.0",
+  "description": "C++ performance, debugging and build-time skills for Claude Code: profiling, benchmarks, allocations, data layout, frame budget, concurrency, sanitizers, crash triage, build time, Qt threading.",
+  "author": { "name": "perevozchiko" }
+}
